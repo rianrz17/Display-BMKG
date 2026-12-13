@@ -125,7 +125,7 @@ def main():
 
     site = ROOT / "site"
     site.mkdir(exist_ok=True)
-    (site / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
+    (site / "data.json").write_text(json.dumps(data, ensure_ascii=True, indent=1), "utf-8")
     shutil.copy(ROOT / "index.html", site / "index.html")
     (site / ".nojekyll").write_text("")
     print("OK ->", site / "data.json", data["_diperbarui"])
