@@ -4,7 +4,7 @@ Slideshow 10 slide untuk layar informasi. GitHub Actions menarik data terbuka BM
 
 | Slide | Sumber |
 |---|---|
-| Prakiraan cuaca | OTOMATIS · api.bmkg.go.id/publik/prakiraan-cuaca |
+| Prakiraan cuaca 10 kecamatan Samarinda | OTOMATIS · api.bmkg.go.id/publik/prakiraan-cuaca |
 | Gempa | OTOMATIS · data.bmkg.go.id (autogempa, gempadirasakan) |
 | Peringatan dini | OTOMATIS (disaring kata kunci wilayah) · bmkg.go.id/alerts/nowcast/id |
 | ISPU, FDRS, SiCASMA, HTH, dasarian, maritim, gambar radar/satelit | MANUAL · `data/manual.json` |
@@ -14,7 +14,7 @@ Slideshow 10 slide untuk layar informasi. GitHub Actions menarik data terbuka BM
 1. **Buat repo** di GitHub (mis. `display-bmkg`), upload seluruh isi folder ini ke branch `main`.
    - ✅ Cek: folder `.github/workflows/deploy.yml` ikut terupload.
 2. **Aktifkan Pages**: Settings → Pages → *Build and deployment* → Source: **GitHub Actions**.
-3. **Isi kode wilayah**: edit `config.json`, ganti setiap `ISI-KODE-ADM4` dengan kode Kemendagri level 4 (kelurahan/desa), format `64.72.xx.xxxx`.
+3. **Isi kode wilayah**: edit `config.json`, kode `adm4` sudah terisi dengan kelurahan pertama (`64.72.KK.1001`) tiap kecamatan sebagai wakil. API BMKG hanya melayani level kelurahan/desa, bukan kecamatan; ganti dengan kelurahan lain bila ingin yang lebih sentral.
    - ✅ Cek: buka `https://api.bmkg.go.id/publik/prakiraan-cuaca?adm4=KODEANDA` di browser, harus muncul JSON.
 4. **Jalankan pertama kali**: tab Actions → *Build & Deploy Display BMKG* → Run workflow.
    - ✅ Cek: job hijau; log menampilkan `OK -> site/data.json`. Peringatan kuning `::warning::` berarti satu sumber gagal (data lama dipakai), bukan error fatal.
