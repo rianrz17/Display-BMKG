@@ -1,0 +1,41 @@
+{
+ "lokasi": [
+  {
+   "kota": "Samarinda",
+   "adm4": "ISI-KODE-ADM4"
+  },
+  {
+   "kota": "Balikpapan",
+   "adm4": "ISI-KODE-ADM4"
+  },
+  {
+   "kota": "Bontang",
+   "adm4": "ISI-KODE-ADM4"
+  },
+  {
+   "kota": "Tenggarong",
+   "adm4": "ISI-KODE-ADM4"
+  },
+  {
+   "kota": "Sangatta",
+   "adm4": "ISI-KODE-ADM4"
+  },
+  {
+   "kota": "Berau",
+   "adm4": "ISI-KODE-ADM4"
+  }
+ ],
+ "kata_kunci_peringatan": [
+  "Kalimantan Timur",
+  "Kaltim",
+  "Samarinda",
+  "Kutai",
+  "Balikpapan",
+  "Bontang",
+  "Berau",
+  "Paser",
+  "Penajam",
+  "Mahakam"
+ ],
+ "jumlah_gempa_dirasakan": 5
+}
