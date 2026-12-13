@@ -23,8 +23,9 @@ main{flex:1;position:relative;margin:0 clamp(12px,2.4vw,36px);min-height:0}
 .c{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:clamp(10px,1.6vw,24px);backdrop-filter:blur(12px);min-height:0;position:relative;overflow:hidden}
 .g3{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)}
 .gc{grid-template-columns:repeat(3,1fr)}
+.g5{grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr)}
 .gl{grid-template-columns:1.3fr 1fr}.g2{grid-template-columns:1fr 1fr}
-@media(max-width:760px){.g3{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr)}.g2,.gl,.gc{grid-template-columns:1fr}}
+@media(max-width:760px){.g3{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr)}.g2,.gl,.gc{grid-template-columns:1fr}.g5{grid-template-columns:1fr 1fr;grid-template-rows:none}}
 .big{font-size:clamp(28px,5vw,72px);font-weight:700;line-height:1}
 .ic{font-size:clamp(34px,5.4vw,80px);line-height:1}
 .mu{color:var(--mu);font-size:clamp(11px,1.4vw,20px)}
@@ -63,50 +64,389 @@ main{flex:1;position:relative;margin:0 clamp(12px,2.4vw,36px);min-height:0}
 <!-- ===== BLOK DATA: edit di sini, atau taruh isi yang sama di file data.json di folder yang sama ===== -->
 <script type="application/json" id="cfg">
 {
- "stasiun":"Stasiun Meteorologi Kelas II APT Pranoto","sub":"BMKG · Samarinda, Kalimantan Timur",
- "label":"DATA CONTOH","durasi":12,
- "gambar":{"radar":"","satelit":"","fdrs":"","peringatan":"","hth":"","maritim":""},
- "ticker":["⚠️ Peringatan dini (contoh): potensi hujan lebat disertai petir di sebagian Kalimantan Timur","🔥 Waspada karhutla di Kutai Timur","🌊 Waspada angin kencang di alur Sungai Mahakam bagian hulu","Sumber resmi: BMKG"],
- "cuaca":[
-  {"kota":"Samarinda","kode":61,"tmin":24,"tmax":31,"rh":82,"angin":9},
-  {"kota":"Balikpapan","kode":2,"tmin":25,"tmax":31,"rh":80,"angin":11},
-  {"kota":"Bontang","kode":1,"tmin":25,"tmax":32,"rh":78,"angin":8},
-  {"kota":"Tenggarong","kode":60,"tmin":24,"tmax":31,"rh":84,"angin":7},
-  {"kota":"Sangatta","kode":4,"tmin":25,"tmax":32,"rh":79,"angin":10},
-  {"kota":"Berau","kode":95,"tmin":24,"tmax":30,"rh":86,"angin":14}],
- "peringatan":[
-  {"wilayah":"Kutai Timur","info":"Hujan lebat disertai petir · s.d. 18:00 WITA","tingkat":"Siaga"},
-  {"wilayah":"Kutai Kartanegara","info":"Hujan sedang–lebat · s.d. 17:00 WITA","tingkat":"Waspada"},
-  {"wilayah":"Samarinda","info":"Hujan petir · s.d. 16:00 WITA","tingkat":"Waspada"},
-  {"wilayah":"Berau","info":"Angin kencang · s.d. 20:00 WITA","tingkat":"Waspada"}],
- "gempa":{"mag":"M 4.6","lokasi":"Laut Sulawesi, 85 km BaratLaut Tarakan","detail":"13 Des 2026 · 09:27 WITA · Kedalaman 10 km · Dirasakan (MMI) II–III Tarakan","tsunami":"Tidak berpotensi tsunami",
-  "daftar":[
-   {"mag":"M 3.8","lokasi":"Kutai Kartanegara","jarak":"10 km","waktu":"08:41"},
-   {"mag":"M 4.1","lokasi":"Laut Sulawesi","jarak":"35 km","waktu":"06:12"},
-   {"mag":"M 3.2","lokasi":"Paser","jarak":"12 km","waktu":"02:55"},
-   {"mag":"M 4.4","lokasi":"Kepulauan Talaud","jarak":"58 km","waktu":"Kemarin"}]},
- "ispu":[{"kota":"Samarinda","nilai":62},{"kota":"Balikpapan","nilai":48},{"kota":"Bontang","nilai":55},{"kota":"Tenggarong","nilai":83},{"kota":"Sangatta","nilai":41},{"kota":"Berau","nilai":108}],
- "fdrs":[
-  {"wilayah":"Samarinda","level":"Sedang"},{"wilayah":"Kutai Kartanegara","level":"Tinggi"},{"wilayah":"Kutai Timur","level":"Sangat Tinggi"},
-  {"wilayah":"Kutai Barat","level":"Sedang"},{"wilayah":"Paser","level":"Tinggi"},{"wilayah":"Berau","level":"Rendah"},{"wilayah":"Penajam Paser Utara","level":"Tinggi"}],
- "sicasma":[
-  {"lokasi":"Samarinda","kode":61,"angin":9,"jp":5,"status":"Waspada"},
-  {"lokasi":"Tenggarong","kode":60,"angin":8,"jp":6,"status":"Waspada"},
-  {"lokasi":"Kota Bangun","kode":2,"angin":6,"jp":10,"status":"Aman"},
-  {"lokasi":"Melak","kode":1,"angin":5,"jp":10,"status":"Aman"},
-  {"lokasi":"Long Iram","kode":4,"angin":7,"jp":10,"status":"Aman"},
-  {"lokasi":"Long Bagun","kode":95,"angin":13,"jp":4,"status":"Bahaya"}],
- "hth":[{"wilayah":"Kutai Timur","hari":34},{"wilayah":"Kutai Kartanegara","hari":22},{"wilayah":"Paser","hari":15},{"wilayah":"Samarinda","hari":8},{"wilayah":"Kutai Barat","hari":4},{"wilayah":"Berau","hari":2}],
- "dasarian":[
-  {"judul":"Dasarian II Desember 2026","tanggal":"11–20 Des","curah":"150–300 mm","wilayah":[{"nama":"Samarinda","sifat":"Atas Normal"},{"nama":"Kutai Kartanegara","sifat":"Normal"},{"nama":"Kutai Timur","sifat":"Normal"},{"nama":"Berau","sifat":"Atas Normal"}]},
-  {"judul":"Dasarian III Desember 2026","tanggal":"21–31 Des","curah":"100–200 mm","wilayah":[{"nama":"Samarinda","sifat":"Normal"},{"nama":"Kutai Kartanegara","sifat":"Normal"},{"nama":"Kutai Timur","sifat":"Bawah Normal"},{"nama":"Berau","sifat":"Normal"}]},
-  {"judul":"Dasarian I Januari 2027","tanggal":"1–10 Jan","curah":"150–300 mm","wilayah":[{"nama":"Samarinda","sifat":"Atas Normal"},{"nama":"Kutai Kartanegara","sifat":"Atas Normal"},{"nama":"Kutai Timur","sifat":"Normal"},{"nama":"Berau","sifat":"Normal"}]}],
- "maritim":[
-  {"perairan":"Selat Makassar bagian utara","angin":"8–18 km/j dari Barat Laut","gelombang":"0.5–1.25 m","kategori":"Rendah"},
-  {"perairan":"Perairan Balikpapan–Paser","angin":"10–20 km/j dari Barat","gelombang":"1.25–2.5 m","kategori":"Sedang"},
-  {"perairan":"Perairan Bontang–Sangatta","angin":"8–15 km/j dari Barat Laut","gelombang":"0.5–1.25 m","kategori":"Rendah"},
-  {"perairan":"Perairan Kepulauan Derawan","angin":"12–25 km/j dari Barat","gelombang":"1.25–2.5 m","kategori":"Sedang"},
-  {"perairan":"Laut Sulawesi bagian selatan","angin":"15–28 km/j dari Barat Laut","gelombang":"2.5–4.0 m","kategori":"Tinggi"}]
+ "stasiun": "Stasiun Meteorologi Kelas II APT Pranoto",
+ "sub": "BMKG · Samarinda, Kalimantan Timur",
+ "label": "DATA CONTOH",
+ "durasi": 12,
+ "gambar": {
+  "radar": "",
+  "satelit": "",
+  "fdrs": "",
+  "peringatan": "",
+  "hth": "",
+  "maritim": ""
+ },
+ "ticker": [
+  "⚠️ Peringatan dini (contoh): potensi hujan lebat disertai petir di sebagian Kalimantan Timur",
+  "🔥 Waspada karhutla di Kutai Timur",
+  "🌊 Waspada angin kencang di alur Sungai Mahakam bagian hulu",
+  "Sumber resmi: BMKG"
+ ],
+ "cuaca": [
+  {
+   "kota": "Palaran",
+   "kode": 61,
+   "tmin": 24,
+   "tmax": 32,
+   "rh": 78,
+   "angin": 6
+  },
+  {
+   "kota": "Samarinda Seberang",
+   "kode": 2,
+   "tmin": 25,
+   "tmax": 31,
+   "rh": 80,
+   "angin": 9
+  },
+  {
+   "kota": "Samarinda Ulu",
+   "kode": 60,
+   "tmin": 24,
+   "tmax": 31,
+   "rh": 82,
+   "angin": 12
+  },
+  {
+   "kota": "Samarinda Ilir",
+   "kode": 1,
+   "tmin": 25,
+   "tmax": 32,
+   "rh": 84,
+   "angin": 6
+  },
+  {
+   "kota": "Samarinda Utara",
+   "kode": 4,
+   "tmin": 24,
+   "tmax": 31,
+   "rh": 86,
+   "angin": 9
+  },
+  {
+   "kota": "Sungai Kunjang",
+   "kode": 61,
+   "tmin": 25,
+   "tmax": 31,
+   "rh": 78,
+   "angin": 12
+  },
+  {
+   "kota": "Sambutan",
+   "kode": 2,
+   "tmin": 24,
+   "tmax": 32,
+   "rh": 80,
+   "angin": 6
+  },
+  {
+   "kota": "Sungai Pinang",
+   "kode": 0,
+   "tmin": 25,
+   "tmax": 31,
+   "rh": 82,
+   "angin": 9
+  },
+  {
+   "kota": "Samarinda Kota",
+   "kode": 1,
+   "tmin": 24,
+   "tmax": 31,
+   "rh": 84,
+   "angin": 12
+  },
+  {
+   "kota": "Loa Janan Ilir",
+   "kode": 60,
+   "tmin": 25,
+   "tmax": 32,
+   "rh": 86,
+   "angin": 6
+  }
+ ],
+ "peringatan": [
+  {
+   "wilayah": "Kutai Timur",
+   "info": "Hujan lebat disertai petir · s.d. 18:00 WITA",
+   "tingkat": "Siaga"
+  },
+  {
+   "wilayah": "Kutai Kartanegara",
+   "info": "Hujan sedang–lebat · s.d. 17:00 WITA",
+   "tingkat": "Waspada"
+  },
+  {
+   "wilayah": "Samarinda",
+   "info": "Hujan petir · s.d. 16:00 WITA",
+   "tingkat": "Waspada"
+  },
+  {
+   "wilayah": "Berau",
+   "info": "Angin kencang · s.d. 20:00 WITA",
+   "tingkat": "Waspada"
+  }
+ ],
+ "gempa": {
+  "mag": "M 4.6",
+  "lokasi": "Laut Sulawesi, 85 km BaratLaut Tarakan",
+  "detail": "13 Des 2026 · 09:27 WITA · Kedalaman 10 km · Dirasakan (MMI) II–III Tarakan",
+  "tsunami": "Tidak berpotensi tsunami",
+  "daftar": [
+   {
+    "mag": "M 3.8",
+    "lokasi": "Kutai Kartanegara",
+    "jarak": "10 km",
+    "waktu": "08:41"
+   },
+   {
+    "mag": "M 4.1",
+    "lokasi": "Laut Sulawesi",
+    "jarak": "35 km",
+    "waktu": "06:12"
+   },
+   {
+    "mag": "M 3.2",
+    "lokasi": "Paser",
+    "jarak": "12 km",
+    "waktu": "02:55"
+   },
+   {
+    "mag": "M 4.4",
+    "lokasi": "Kepulauan Talaud",
+    "jarak": "58 km",
+    "waktu": "Kemarin"
+   }
+  ]
+ },
+ "ispu": [
+  {
+   "kota": "Samarinda",
+   "nilai": 62
+  },
+  {
+   "kota": "Balikpapan",
+   "nilai": 48
+  },
+  {
+   "kota": "Bontang",
+   "nilai": 55
+  },
+  {
+   "kota": "Tenggarong",
+   "nilai": 83
+  },
+  {
+   "kota": "Sangatta",
+   "nilai": 41
+  },
+  {
+   "kota": "Berau",
+   "nilai": 108
+  }
+ ],
+ "fdrs": [
+  {
+   "wilayah": "Samarinda",
+   "level": "Sedang"
+  },
+  {
+   "wilayah": "Kutai Kartanegara",
+   "level": "Tinggi"
+  },
+  {
+   "wilayah": "Kutai Timur",
+   "level": "Sangat Tinggi"
+  },
+  {
+   "wilayah": "Kutai Barat",
+   "level": "Sedang"
+  },
+  {
+   "wilayah": "Paser",
+   "level": "Tinggi"
+  },
+  {
+   "wilayah": "Berau",
+   "level": "Rendah"
+  },
+  {
+   "wilayah": "Penajam Paser Utara",
+   "level": "Tinggi"
+  }
+ ],
+ "sicasma": [
+  {
+   "lokasi": "Samarinda",
+   "kode": 61,
+   "angin": 9,
+   "jp": 5,
+   "status": "Waspada"
+  },
+  {
+   "lokasi": "Tenggarong",
+   "kode": 60,
+   "angin": 8,
+   "jp": 6,
+   "status": "Waspada"
+  },
+  {
+   "lokasi": "Kota Bangun",
+   "kode": 2,
+   "angin": 6,
+   "jp": 10,
+   "status": "Aman"
+  },
+  {
+   "lokasi": "Melak",
+   "kode": 1,
+   "angin": 5,
+   "jp": 10,
+   "status": "Aman"
+  },
+  {
+   "lokasi": "Long Iram",
+   "kode": 4,
+   "angin": 7,
+   "jp": 10,
+   "status": "Aman"
+  },
+  {
+   "lokasi": "Long Bagun",
+   "kode": 95,
+   "angin": 13,
+   "jp": 4,
+   "status": "Bahaya"
+  }
+ ],
+ "hth": [
+  {
+   "wilayah": "Kutai Timur",
+   "hari": 34
+  },
+  {
+   "wilayah": "Kutai Kartanegara",
+   "hari": 22
+  },
+  {
+   "wilayah": "Paser",
+   "hari": 15
+  },
+  {
+   "wilayah": "Samarinda",
+   "hari": 8
+  },
+  {
+   "wilayah": "Kutai Barat",
+   "hari": 4
+  },
+  {
+   "wilayah": "Berau",
+   "hari": 2
+  }
+ ],
+ "dasarian": [
+  {
+   "judul": "Dasarian II Desember 2026",
+   "tanggal": "11–20 Des",
+   "curah": "150–300 mm",
+   "wilayah": [
+    {
+     "nama": "Samarinda",
+     "sifat": "Atas Normal"
+    },
+    {
+     "nama": "Kutai Kartanegara",
+     "sifat": "Normal"
+    },
+    {
+     "nama": "Kutai Timur",
+     "sifat": "Normal"
+    },
+    {
+     "nama": "Berau",
+     "sifat": "Atas Normal"
+    }
+   ]
+  },
+  {
+   "judul": "Dasarian III Desember 2026",
+   "tanggal": "21–31 Des",
+   "curah": "100–200 mm",
+   "wilayah": [
+    {
+     "nama": "Samarinda",
+     "sifat": "Normal"
+    },
+    {
+     "nama": "Kutai Kartanegara",
+     "sifat": "Normal"
+    },
+    {
+     "nama": "Kutai Timur",
+     "sifat": "Bawah Normal"
+    },
+    {
+     "nama": "Berau",
+     "sifat": "Normal"
+    }
+   ]
+  },
+  {
+   "judul": "Dasarian I Januari 2027",
+   "tanggal": "1–10 Jan",
+   "curah": "150–300 mm",
+   "wilayah": [
+    {
+     "nama": "Samarinda",
+     "sifat": "Atas Normal"
+    },
+    {
+     "nama": "Kutai Kartanegara",
+     "sifat": "Atas Normal"
+    },
+    {
+     "nama": "Kutai Timur",
+     "sifat": "Normal"
+    },
+    {
+     "nama": "Berau",
+     "sifat": "Normal"
+    }
+   ]
+  }
+ ],
+ "maritim": [
+  {
+   "perairan": "Selat Makassar bagian utara",
+   "angin": "8–18 km/j dari Barat Laut",
+   "gelombang": "0.5–1.25 m",
+   "kategori": "Rendah"
+  },
+  {
+   "perairan": "Perairan Balikpapan–Paser",
+   "angin": "10–20 km/j dari Barat",
+   "gelombang": "1.25–2.5 m",
+   "kategori": "Sedang"
+  },
+  {
+   "perairan": "Perairan Bontang–Sangatta",
+   "angin": "8–15 km/j dari Barat Laut",
+   "gelombang": "0.5–1.25 m",
+   "kategori": "Rendah"
+  },
+  {
+   "perairan": "Perairan Kepulauan Derawan",
+   "angin": "12–25 km/j dari Barat",
+   "gelombang": "1.25–2.5 m",
+   "kategori": "Sedang"
+  },
+  {
+   "perairan": "Laut Sulawesi bagian selatan",
+   "angin": "15–28 km/j dari Barat Laut",
+   "gelombang": "2.5–4.0 m",
+   "kategori": "Tinggi"
+  }
+ ]
 }
 </script>
 
@@ -123,7 +463,7 @@ function barRow(n,sub,t,c,w){return '<div class="row" style="flex-wrap:wrap"><sp
 function lv(v){return v<=50?["Baik","#22c55e"]:v<=100?["Sedang","#3b82f6"]:v<=200?["Tidak Sehat","#eab308"]:["Sangat Tidak Sehat","#ef4444"]}
 function hk(d){return d<=5?["Sangat Pendek","#22c55e"]:d<=10?["Pendek","#84cc16"]:d<=20?["Menengah","#eab308"]:d<=30?["Panjang","#f97316"]:["Sangat Panjang","#ef4444"]}
 var SL=[
-["Prakiraan Cuaca","⛅",function(){return '<div class="g g3">'+D.cuaca.map(function(x){return '<div class="c"><div class="nm">'+x.kota+'</div><div style="display:flex;align-items:center;gap:14px;margin:8px 0"><div class="ic">'+(WI[x.kode]||"⛅")+'</div><div class="big">'+x.tmin+'–'+x.tmax+'°</div></div><div class="nm" style="color:var(--ac2)">'+(WN[x.kode]||"")+'</div><div class="mu">Kelembapan '+x.rh+'% · Angin '+x.angin+' km/j</div></div>'}).join("")+'</div>'}],
+["Prakiraan Cuaca Kecamatan Samarinda","⛅",function(){return '<div class="g g5">'+D.cuaca.map(function(x){return '<div class="c"><div class="nm">'+x.kota+'</div><div style="display:flex;align-items:center;gap:8px;margin:6px 0"><div class="ic" style="font-size:clamp(26px,3.6vw,54px)">'+(WI[x.kode]||"⛅")+'</div><div class="big" style="font-size:clamp(18px,2.8vw,40px)">'+x.tmin+'–'+x.tmax+'°</div></div><div class="nm" style="color:var(--ac2);font-size:clamp(12px,1.6vw,22px)">'+(WN[x.kode]||"")+'</div><div class="mu">RH '+x.rh+'% · Angin '+x.angin+' km/j</div></div>'}).join("")+'</div>'}],
 ["Peringatan Dini Cuaca","⚠️",function(){var p=D.peringatan;return '<div class="g gl"><div class="c" style="padding:0">'+ib("peringatan","Peta Peringatan Dini Cuaca",30)+'</div><div class="c"><div class="mu">'+(p.length?p.length+' wilayah dalam peringatan dini':'Tidak ada peringatan dini aktif')+'</div>'+rows(p.map(function(x){return [x.wilayah,x.info,x.tingkat]}))+'</div></div>'}],
 ["Citra Radar & Satelit","🛰️",function(){return '<div class="g g2"><div class="c" style="padding:0">'+ib("radar","Citra Radar Cuaca",200)+'</div><div class="c" style="padding:0">'+ib("satelit","Citra Satelit Himawari",260)+'</div></div>'}],
 ["Informasi Gempa Bumi","🌋",function(){var g=D.gempa;return '<div class="g gl"><div class="c eq"><div class="mu">Gempa terkini</div><div class="big">'+g.mag+'</div><div class="nm">'+g.lokasi+'</div><div class="mu">'+g.detail+'</div><div>'+pill(g.tsunami,g.tsunami.indexOf("Tidak")==0?"#2dd4bf":"#ef4444")+'</div></div><div class="c"><div class="nm" style="margin-bottom:6px">Gempa terbaru</div>'+g.daftar.map(function(x){return '<div class="row"><span><b>'+x.mag+'</b> · '+x.lokasi+'</span><span class="mu">'+x.jarak+' · '+x.waktu+'</span></div>'}).join("")+'</div></div>'}],
