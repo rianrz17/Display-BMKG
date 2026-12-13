@@ -1,6 +1,6 @@
 {
  "stasiun": "Stasiun Meteorologi Kelas II APT Pranoto",
- "sub": "BMKG · Samarinda, Kalimantan Timur",
+ "sub": "BMKG 路 Samarinda, Kalimantan Timur",
  "label": "DATA CONTOH",
  "durasi": 12,
  "gambar": {
@@ -12,87 +12,119 @@
   "maritim": ""
  },
  "ticker": [
-  "⚠️ Peringatan dini (contoh): potensi hujan lebat disertai petir di sebagian Kalimantan Timur",
-  "🔥 Waspada karhutla di Kutai Timur",
-  "🌊 Waspada angin kencang di alur Sungai Mahakam bagian hulu",
+  "鈿狅笍 Peringatan dini (contoh): potensi hujan lebat disertai petir di sebagian Kalimantan Timur",
+  "馃敟 Waspada karhutla di Kutai Timur",
+  "馃寠 Waspada angin kencang di alur Sungai Mahakam bagian hulu",
   "Sumber resmi: BMKG"
  ],
  "cuaca": [
   {
-   "kota": "Samarinda",
+   "kota": "Palaran",
    "kode": 61,
    "tmin": 24,
+   "tmax": 32,
+   "rh": 78,
+   "angin": 6
+  },
+  {
+   "kota": "Samarinda Seberang",
+   "kode": 2,
+   "tmin": 25,
+   "tmax": 31,
+   "rh": 80,
+   "angin": 9
+  },
+  {
+   "kota": "Samarinda Ulu",
+   "kode": 60,
+   "tmin": 24,
+   "tmax": 31,
+   "rh": 82,
+   "angin": 12
+  },
+  {
+   "kota": "Samarinda Ilir",
+   "kode": 1,
+   "tmin": 25,
+   "tmax": 32,
+   "rh": 84,
+   "angin": 6
+  },
+  {
+   "kota": "Samarinda Utara",
+   "kode": 4,
+   "tmin": 24,
+   "tmax": 31,
+   "rh": 86,
+   "angin": 9
+  },
+  {
+   "kota": "Sungai Kunjang",
+   "kode": 61,
+   "tmin": 25,
+   "tmax": 31,
+   "rh": 78,
+   "angin": 12
+  },
+  {
+   "kota": "Sambutan",
+   "kode": 2,
+   "tmin": 24,
+   "tmax": 32,
+   "rh": 80,
+   "angin": 6
+  },
+  {
+   "kota": "Sungai Pinang",
+   "kode": 0,
+   "tmin": 25,
    "tmax": 31,
    "rh": 82,
    "angin": 9
   },
   {
-   "kota": "Balikpapan",
-   "kode": 2,
-   "tmin": 25,
-   "tmax": 31,
-   "rh": 80,
-   "angin": 11
-  },
-  {
-   "kota": "Bontang",
+   "kota": "Samarinda Kota",
    "kode": 1,
-   "tmin": 25,
-   "tmax": 32,
-   "rh": 78,
-   "angin": 8
-  },
-  {
-   "kota": "Tenggarong",
-   "kode": 60,
    "tmin": 24,
    "tmax": 31,
    "rh": 84,
-   "angin": 7
+   "angin": 12
   },
   {
-   "kota": "Sangatta",
-   "kode": 4,
+   "kota": "Loa Janan Ilir",
+   "kode": 60,
    "tmin": 25,
    "tmax": 32,
-   "rh": 79,
-   "angin": 10
-  },
-  {
-   "kota": "Berau",
-   "kode": 95,
-   "tmin": 24,
-   "tmax": 30,
    "rh": 86,
-   "angin": 14
+   "angin": 6
   }
  ],
  "peringatan": [
   {
    "wilayah": "Kutai Timur",
-   "info": "Hujan lebat disertai petir · s.d. 18:00 WITA",
+   "info": "Hujan lebat disertai petir 路 s.d. 18:00 WITA",
    "tingkat": "Siaga"
   },
   {
    "wilayah": "Kutai Kartanegara",
-   "info": "Hujan sedang–lebat · s.d. 17:00 WITA",
+   "info": "Hujan sedang鈥搇ebat 路 s.d. 17:00 WITA",
    "tingkat": "Waspada"
   },
   {
    "wilayah": "Samarinda",
-   "info": "Hujan petir · s.d. 16:00 WITA",
+   "info": "Hujan petir 路 s.d. 16:00 WITA",
    "tingkat": "Waspada"
   },
   {
    "wilayah": "Berau",
-   "info": "Angin kencang · s.d. 20:00 WITA",
+   "info": "Angin kencang 路 s.d. 20:00 WITA",
    "tingkat": "Waspada"
   }
  ],
  "gempa": {
   "mag": "M 4.6",
   "lokasi": "Laut Sulawesi, 85 km BaratLaut Tarakan",
-  "detail": "13 Des 2026 · 09:27 WITA · Kedalaman 10 km · Dirasakan (MMI) II–III Tarakan",
+  "detail": "13 Des 2026 路 09:27 WITA 路 Kedalaman 10 km 路 Dirasakan (MMI) II鈥揑II Tarakan",
   "tsunami": "Tidak berpotensi tsunami",
   "daftar": [
    {
@@ -250,8 +282,8 @@
  "dasarian": [
   {
    "judul": "Dasarian II Desember 2026",
-   "tanggal": "11–20 Des",
-   "curah": "150–300 mm",
+   "tanggal": "11鈥?0 Des",
+   "curah": "150鈥?00 mm",
    "wilayah": [
     {
      "nama": "Samarinda",
@@ -273,8 +305,8 @@
   },
   {
    "judul": "Dasarian III Desember 2026",
-   "tanggal": "21–31 Des",
-   "curah": "100–200 mm",
+   "tanggal": "21鈥?1 Des",
+   "curah": "100鈥?00 mm",
    "wilayah": [
     {
      "nama": "Samarinda",
@@ -296,8 +328,8 @@
   },
   {
    "judul": "Dasarian I Januari 2027",
-   "tanggal": "1–10 Jan",
-   "curah": "150–300 mm",
+   "tanggal": "1鈥?0 Jan",
+   "curah": "150鈥?00 mm",
    "wilayah": [
     {
      "nama": "Samarinda",
@@ -321,32 +353,32 @@
  "maritim": [
   {
    "perairan": "Selat Makassar bagian utara",
-   "angin": "8–18 km/j dari Barat Laut",
-   "gelombang": "0.5–1.25 m",
+   "angin": "8鈥?8 km/j dari Barat Laut",
+   "gelombang": "0.5鈥?.25 m",
    "kategori": "Rendah"
   },
   {
-   "perairan": "Perairan Balikpapan–Paser",
-   "angin": "10–20 km/j dari Barat",
-   "gelombang": "1.25–2.5 m",
+   "perairan": "Perairan Balikpapan鈥揚aser",
+   "angin": "10鈥?0 km/j dari Barat",
+   "gelombang": "1.25鈥?.5 m",
    "kategori": "Sedang"
   },
   {
-   "perairan": "Perairan Bontang–Sangatta",
-   "angin": "8–15 km/j dari Barat Laut",
-   "gelombang": "0.5–1.25 m",
+   "perairan": "Perairan Bontang鈥揝angatta",
+   "angin": "8鈥?5 km/j dari Barat Laut",
+   "gelombang": "0.5鈥?.25 m",
    "kategori": "Rendah"
   },
   {
    "perairan": "Perairan Kepulauan Derawan",
-   "angin": "12–25 km/j dari Barat",
-   "gelombang": "1.25–2.5 m",
+   "angin": "12鈥?5 km/j dari Barat",
+   "gelombang": "1.25鈥?.5 m",
    "kategori": "Sedang"
   },
   {
    "perairan": "Laut Sulawesi bagian selatan",
-   "angin": "15–28 km/j dari Barat Laut",
-   "gelombang": "2.5–4.0 m",
+   "angin": "15鈥?8 km/j dari Barat Laut",
+   "gelombang": "2.5鈥?.0 m",
    "kategori": "Tinggi"
   }
  ]
