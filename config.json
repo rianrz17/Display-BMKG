@@ -1,28 +1,44 @@
 {
  "lokasi": [
   {
-   "kota": "Samarinda",
-   "adm4": "ISI-KODE-ADM4"
+   "kota": "Palaran",
+   "adm4": "64.72.01.1001"
   },
   {
-   "kota": "Balikpapan",
-   "adm4": "ISI-KODE-ADM4"
+   "kota": "Samarinda Seberang",
+   "adm4": "64.72.02.1001"
   },
   {
-   "kota": "Bontang",
-   "adm4": "ISI-KODE-ADM4"
+   "kota": "Samarinda Ulu",
+   "adm4": "64.72.03.1001"
   },
   {
-   "kota": "Tenggarong",
-   "adm4": "ISI-KODE-ADM4"
+   "kota": "Samarinda Ilir",
+   "adm4": "64.72.04.1001"
   },
   {
-   "kota": "Sangatta",
-   "adm4": "ISI-KODE-ADM4"
+   "kota": "Samarinda Utara",
+   "adm4": "64.72.05.1001"
   },
   {
-   "kota": "Berau",
-   "adm4": "ISI-KODE-ADM4"
+   "kota": "Sungai Kunjang",
+   "adm4": "64.72.06.1001"
+  },
+  {
+   "kota": "Sambutan",
+   "adm4": "64.72.07.1001"
+  },
+  {
+   "kota": "Sungai Pinang",
+   "adm4": "64.72.08.1001"
+  },
+  {
+   "kota": "Samarinda Kota",
+   "adm4": "64.72.09.1001"
+  },
+  {
+   "kota": "Loa Janan Ilir",
+   "adm4": "64.72.10.1001"
   }
  ],
  "kata_kunci_peringatan": [
